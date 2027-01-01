@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>محمد شحاته — مونتاج وموشن جرافيك | Mohammed Shahat</title>
+<meta name="description" content="محمد شحاته — مونتير ومصمم موشن جرافيك. أعمال: ريلز وشورتس، موشن تايبوغرافي، تحريك شعار، أغلفة وثيربنيل.">
+<style>
+  :root{
+    --bg:#0d0f12;
+    --card:#151a20;
+    --line:#242c35;
+    --text:#eef2f6;
+    --muted:#93a1b1;
+    --accent:#f5c451;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    background:var(--bg);color:var(--text);
+    font-family:"Segoe UI",Tahoma,system-ui,-apple-system,sans-serif;
+    line-height:1.7;
+  }
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+  a{color:inherit}
+
+  header.hero{
+    padding:84px 0 64px;
+    background:
+      radial-gradient(900px 380px at 80% -10%, rgba(245,196,81,.16), transparent 70%),
+      radial-gradient(700px 320px at 10% 0%, rgba(90,140,255,.10), transparent 70%);
+    border-bottom:1px solid var(--line);
+  }
+  .kicker{
+    color:var(--accent);font-size:.85rem;letter-spacing:.14em;
+    text-transform:uppercase;margin:0 0 14px
+  }
+  h1{font-size:clamp(1.9rem,4.4vw,3rem);line-height:1.25;margin:0 0 10px;font-weight:800}
+  .latin{direction:ltr;unicode-bidi:isolate;display:inline-block}
+  .sub{color:var(--muted);font-size:1.05rem;margin:0 0 26px;max-width:62ch}
+  .btns{display:flex;gap:12px;flex-wrap:wrap}
+  .btn{
+    display:inline-block;padding:12px 22px;border-radius:10px;
+    text-decoration:none;font-weight:700;font-size:.95rem;
+    border:1px solid var(--line);background:var(--card);
+    transition:.18s ease;
+  }
+  .btn.primary{background:var(--accent);color:#161616;border-color:var(--accent)}
+  .btn:hover{transform:translateY(-2px)}
+
+  section{padding:56px 0;border-bottom:1px solid var(--line)}
+  h2{font-size:1.5rem;margin:0 0 6px;font-weight:800}
+  .lead{color:var(--muted);margin:0 0 30px;max-width:70ch}
+
+  .grid{display:grid;gap:22px;grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:14px;
+    overflow:hidden;display:flex;flex-direction:column;
+  }
+  .frame{position:relative;width:100%;aspect-ratio:16/9;background:#000}
+  .frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+  .card .body{padding:16px 18px 20px}
+  .card h3{margin:0 0 6px;font-size:1.02rem;font-weight:700}
+  .card p{margin:0;color:var(--muted);font-size:.9rem}
+  .tag{
+    display:inline-block;font-size:.72rem;color:var(--accent);
+    border:1px solid rgba(245,196,81,.35);border-radius:999px;
+    padding:2px 10px;margin-bottom:10px
+  }
+
+  .covers{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(190px,1fr))}
+  .covers figure{margin:0;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--card)}
+  .covers img{display:block;width:100%;height:auto}
+
+  .bio p{margin:0 0 16px;color:#d5dde6;max-width:72ch}
+  .bio .en{direction:ltr;text-align:left;color:var(--muted);font-size:.95rem}
+
+  footer{padding:46px 0 64px;color:var(--muted);font-size:.92rem}
+  footer a{color:var(--accent);text-decoration:none}
+  .chips{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0 0;padding:0;list-style:none}
+  .chips li{border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:.85rem;color:var(--muted)}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <p class="kicker">مونتاج • موشن جرافيك • فيديو قصير</p>
+    <h1>محمد شحاته<br><span class="latin">Mohammed Shahat</span></h1>
+    <p class="sub">
+      مونتير ومصمم موشن جرافيك. بعمل فيديوهات قصيرة وريلز وشورتس، موشن تايبوغرافي،
+      تحريك شعارات، وأغلفة وثيربنيل لقنوات يوتيوب.
+    </p>
+    <div class="btns">
+      <a class="btn primary" href="#work">شوف الأعمال</a>
+      <a class="btn" href="#contact">تواصل معايا</a>
+    </div>
+  </div>
+</header>
+
+<section class="bio" id="about">
+  <div class="wrap">
+    <h2>نبذة</h2>
+    <p class="lead">شغل حقيقي، مش كلام.</p>
+    <p>
+      بشتغل على مونتاج الفيديو من الأول للآخر: قص وترتيب، إيقاع، كابشن ونصوص متحركة،
+      مؤثرات بسيطة، وتظبيط الصوت. بستخدم أدوات المونتاج والموشن عشان أطلع فيديو واضح
+      وسريع مناسب للريلز والشورتس، وكمان فيديوهات أطول للقنوات.
+    </p>
+    <p>
+      كل اللي تحت نماذج شغل عملتها بنفسي عشان أعرض أسلوبي — مش شغل لعميل، ومفيش هنا
+      أي أرقام مشاهدات أو تقييمات.
+    </p>
+    <p class="en">
+      I'm a video editor and motion designer based in Egypt. I edit short-form content
+      (Reels, Shorts, TikTok), build motion-typography pieces, animate logos, and design
+      YouTube thumbnails and covers. Everything below is a concept sample I made myself
+      to show how I work — not client work.
+    </p>
+  </div>
+</section>
+
+<section id="work">
+  <div class="wrap">
+    <h2>نماذج الشغل</h2>
+    <p class="lead">أربع نماذج: إنترو بصوت، إعلان خدمة، تحريك شعار، ومونتاج ريلز.</p>
+    <div class="grid">
+
+      <article class="card">
+        <div class="frame">
+          <iframe src="https://www.youtube.com/embed/6-sV7JGx5Z4" title="Motion Intro with Voice-Over" loading="lazy" allowfullscreen></iframe>
+        </div>
+        <div class="body">
+          <span class="tag">إنترو / موشن تايبوغرافي</span>
+          <h3>إنترو بصوت</h3>
+          <p>مقدمة متحركة مع تعليق صوتي — بناء المشهد، إيقاع النص، ومزج الصوت.</p>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="frame">
+          <iframe src="https://www.youtube.com/embed/1F50OIksZOM" title="Service Ad — Motion Typography" loading="lazy" allowfullscreen></iframe>
+        </div>
+        <div class="body">
+          <span class="tag">موشن تايبوغرافي</span>
+          <h3>إعلان خدمة</h3>
+          <p>إعلان قصير مبني على النص المتحرك والانتقالات السريعة.</p>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="frame">
+          <iframe src="https://www.youtube.com/embed/FOJilnZcu-o" title="Logo Reveal Animation" loading="lazy" allowfullscreen></iframe>
+        </div>
+        <div class="body">
+          <span class="tag">تحريك شعار</span>
+          <h3>تحريك شعار</h3>
+          <p>ظهور الشعار بحركة نظيفة مع إضاءة وتوقيت مضبوط.</p>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="frame">
+          <iframe src="https://www.youtube.com/embed/fbqTBP6Kz3A" title="Reels Montage Edit" loading="lazy" allowfullscreen></iframe>
+        </div>
+        <div class="body">
+          <span class="tag">ريلز / شورتس</span>
+          <h3>مونتاج ريلز</h3>
+          <p>قطع سريع على الإيقاع، كابشن، وتظبيط الصوت لفيديو رأسي قصير.</p>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section id="zilal">
+  <div class="wrap">
+    <h2>قناة ظلال</h2>
+    <p class="lead">قناة يوتيوب لقصص الرعب بالعربي — بمونتاج ومكساج من شغلي.</p>
+    <div class="grid">
+      <article class="card">
+        <div class="frame">
+          <iframe src="https://www.youtube.com/embed/1zOqEyfhRAQ" title="ظلال — الخربشة" loading="lazy" allowfullscreen></iframe>
+        </div>
+        <div class="body">
+          <span class="tag">قصة / مونتاج كامل</span>
+          <h3>الخربشة — قصة من قناة ظلال</h3>
+          <p>حلقة كاملة: سرد، صوت، ومونتاج. القناة من إنشائي وأنا اللي بجهز حلقاتها.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="design">
+  <div class="wrap">
+    <h2>أغلفة وثيربنيل</h2>
+    <p class="lead">أغلفة لقنوات يوتيوب وريلز — تصميم بصري بسيط وواضح على الموبايل.</p>
+    <div class="covers">
+      <figure><img src="s1.png" alt="غلاف ١" loading="lazy"></figure>
+      <figure><img src="s2.png" alt="غلاف ٢" loading="lazy"></figure>
+      <figure><img src="s3.png" alt="غلاف ٣" loading="lazy"></figure>
+      <figure><img src="s4.png" alt="غلاف ٤" loading="lazy"></figure>
+    </div>
+  </div>
+</section>
+
+<footer id="contact">
+  <div class="wrap">
+    <h2>تواصل</h2>
+    <p>متاح لشغل المونتاج والموشن جرافيك — عن بعد.</p>
+    <p>إيميل: <a href="mailto:fhfhcx2000@gmail.com">fhfhcx2000@gmail.com</a></p>
+    <p>يوتيوب: <a href="https://www.youtube.com/@mohammedshahat7">@mohammedshahat7</a></p>
+    <ul class="chips">
+      <li>مونتاج فيديو</li>
+      <li>ريلز وشورتس</li>
+      <li>موشن تايبوغرافي</li>
+      <li>تحريك شعار</li>
+      <li>أغلفة وثيربنيل</li>
+      <li>تظبيط صوت</li>
+    </ul>
+  </div>
+</footer>
+
+</body>
+</html>
